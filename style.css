@@ -1,0 +1,631 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-bar{
+    margin: auto;
+    margin-top: 40px;
+    width:95%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.logo{
+    width: 56px;
+    height: 74px;
+    
+}
+.link-list{
+    display: flex;
+    gap: 30px;
+}
+.links{
+    list-style: none;
+    font-weight: 700;
+    color: #777;
+    font-family: 'tahoma';
+    font-size: 18px;
+    
+}
+.links:hover{
+    color: #444;
+}
+.try-now{
+    border-radius: 999px;
+    margin-top: -10px;
+    width: 120px;
+    height: 45px;
+    font-weight: 700;
+    color: #5dae87;
+    font-family: 'tahoma';
+    border:2px solid #5dae87 ;
+    font-size: 18px;
+    background-color: white;
+    cursor: pointer;
+}
+.link-list:hover{
+    cursor: pointer;
+}
+.head-img{
+    background-image: url(Images/header-image.jpg);
+    text-align: center;
+    height: 840px;
+    position: relative ;
+    background-repeat: no-repeat;
+    margin-bottom: 70px;
+}
+.head-text{
+    font-size: 108px;
+    font-weight: 700px;
+    text-transform: uppercase;
+    opacity: 0.9;
+    color: #333;
+    font-family: 'Tahoma';
+    letter-spacing: 0.03em;
+    padding-top: 250px;
+    margin-bottom: 20px;
+}
+.head-img p{
+    list-style: none;
+    font-weight: 700;
+    color: #777;
+    font-family: 'tahoma';
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+}
+.head-btn{
+    gap: 30px;
+}
+.btn1{
+    background-color: #5dae87;
+    width: 220px;
+    height: 65px;
+    border-radius: 999px;
+    border: 1px solid #5dae87;
+    margin-right: 20px;
+    color: white;
+    font-size: 18px;
+    font-family: 'Arimo', sans-serif;
+    font-weight: 700;
+}
+.btn2{
+    background-color: transparent;
+    width: 220px;
+    height: 65px;
+    border-radius: 999px;
+    border-color:  #444;
+    color: #444;
+    font-size: 18px;
+    font-family: 'Arimo', sans-serif;
+    font-weight: 550;
+}
+.header h2{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 50px;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.header p{
+    color: #5dae87;
+    font-family: 'tahoma';
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.poster{
+    padding-left: 200px;
+    width: 100%;
+    padding-right: 200px;
+    margin-top: 100px;
+    height: 400px;
+    margin-bottom: 50px;
+}  
+.services{
+    background-color: #f9f9f9;
+    padding: 130px;
+}      
+.box-container{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+}
+.box-img{
+    text-align: center;
+    background-color: #fff;
+    height: 500px;
+    width: 450px;
+}
+.box-img h2{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.box-img p{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    line-height: 1.5;
+}
+.box-img h3{
+    font-family:'Arimo', sans-serif ;
+    color: #5dae87;
+    font-size:18px;
+    text-align: center;
+}
+.service-img{
+    width: 100px;
+    height: 100px;
+    background-color: #f9f9f9;
+    border-radius: 50%;
+    padding-top: 25px;
+    margin: auto;
+    margin-top: 60px;
+}
+.box-img:hover{
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, .1);
+}
+.bright-ideas{
+    background-color: #fff;
+    display: flex;
+    padding-bottom: 100px;
+}
+.bulb{
+    width: 350px;
+    margin-left: 150px;
+    padding-top: 100px;
+    margin-right:150px;
+}
+.ideas h2{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 50px;
+    font-weight: 700;
+    padding-top: 100px;
+    margin-bottom: 25px;
+}
+.ideas p{
+    color: #5dae87;
+    font-family: 'Arimo', sans-serif;
+    font-size: 15px;
+    margin-bottom: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.p1{
+    font-family:  'Arimo', sans-serif ;
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 15px;
+}
+.p2{
+     font-family:  'Arimo', sans-serif ;
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 15px;
+}
+.green-tab{
+    display: grid;
+    grid-template-columns: auto auto;
+    background-color: #5dae87;
+}
+.grid-box{
+    display: grid;
+    grid-template-columns: auto auto;
+    background-color: #5dae87;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+.grid-item{
+    display: flex;
+    align-items: center;
+    margin:auto;
+}
+.grid-item h1{
+    color: white;
+    font-family: 'Arimo', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.text{
+    display: block;
+    margin-left: 30px;
+}
+.grid-item p{
+    color: #bfeed7;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+.lets-talk{
+    display: flex;
+    padding: 100px;
+    padding-left: 120px;
+    margin-bottom:40px
+}
+.lets-talk h2{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+}
+.lets-talk h3{
+     color: #5dae87;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    margin-bottom: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.lets-talk p{
+    font-family:  'Arimo', sans-serif ;
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 20px;
+}
+.mark{
+    align-items: center;
+    display: flex;
+}
+.tick{
+    margin-bottom: 20px;
+    margin-right: 15px;
+}
+.bubble-chat{
+    padding-top: 100px;
+    padding-left: 140px;
+    margin-top: -30px;
+}
+.team{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 100px;
+}
+.team-members{
+    background-color:#f9f9f9;
+    height: 350px;
+    width: 300px;
+    align-items: center;
+}
+.team-members:hover{
+     box-shadow: 0px 0px 40px rgba(0, 0, 0, .1);
+}
+.team-head h2{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.team-head p{
+     color: #5dae87;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.team-box{
+    width: 200px;
+    height:200px;
+    border-radius:50% ;
+    margin-top: -100px;
+    margin-left:50px ;
+}
+.team-images{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: auto;
+    width: 200px;
+    margin-top: 30px;
+}
+.img-content{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    text-align: center;
+    background-color: #e4e4e4;
+}
+.img-content img{
+    margin-top: 20px;
+}
+.portfolio1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-around;
+    gap: 20px;
+    background-color: #fff;
+    padding: 0px 50px;
+    margin-bottom: 35px
+}
+.portfolio2{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-around;
+    gap: 20px;
+    background-color: #fff;
+    padding: 0px 50px;
+    margin-bottom: 160px
+}
+.icon-img{
+    width: 350px;
+    height: 350px;
+}
+.portfolio-head h2{
+    color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.portfolio-head h3{
+    color: #5dae87;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+    margin-bottom: 100px;
+}
+.icon:hover{
+    opacity: .5;
+}
+.subscribe{
+    padding-top: 100px;
+    background-color: #5dae87;
+    padding-bottom: 100px;
+}
+.subscribe h2{
+    color: #fff;
+    font-family: 'Arimo', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.subscribe h3{
+    color: #bfeed7;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    margin-bottom: 60px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+
+}
+.subscribe-btn{
+    margin-left: 250px;
+    
+}
+.subscribe-btn1{
+   width: 250px;
+   height: 60px;
+   border-radius: 999px;
+   background-color: #5dae87;
+   border: 2px solid #eee;
+   text-transform: uppercase;
+   font-weight: 700;
+   font-family: 'Arimo', sans-serif;
+   color: #fff;
+   font-size: 18px;
+   padding-left: 20px;
+}
+.subscribe-btn1:focus{
+    outline: none;
+    color: #fff;
+}
+.subscribe-btn2:focus{
+    outline: none;
+    color: #5dae87;
+}
+.subscribe-btn2{
+    width: 200px;
+    height: 60px;
+    border-radius: 999px;
+    color: #5dae87;
+    background-color: #fff;
+    border: 2px solid #fff;
+    text-transform: uppercase;
+    font-weight: 700;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+}
+.services-container{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    text-align: center;
+}
+.services-box{
+    text-align: center;
+    background-color: #fff;
+    height: 600px;
+    padding: 80px 0px;
+    width: 450px;
+    
+}
+.pay{
+    display: flex;
+    text-align: center;
+    padding: 0px 100px;
+}
+.pay h1{
+    font-family: 'Arimo', sans-serif;
+    font-size: 100px;
+    text-align: center;
+}
+.pay h3{
+    font-family: 'Arimo', sans-serif;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 70px;
+}
+.services-box h2{
+    font-family: 'Arimo', sans-serif;
+    font-size: 16px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #bbb;
+    line-height: 3.0;
+}
+.services-box p{
+    font-family:'Arimo', sans-serif ;
+    font-size: 20px;
+    color:#444;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 60px;
+}
+.button2{
+    background-color:#5dae87;
+    width: 200px;
+    height: 60px;
+    color: #fff;
+    border-radius: 999px;
+    border: 2px solid #5dae87;
+    text-transform: uppercase;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+.button1{
+    background-color: #fff;
+    width: 200px;
+    height: 60px;
+    color: #777;
+    border-radius: 999px;
+    border: 2px solid #777;
+    text-transform: uppercase;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+}
+.button1:hover{
+    background-color: #777;
+    cursor: pointer;
+    color: #fff;
+}
+.button2:hover{
+    background-color:#42966e ;
+    cursor: pointer;
+    color: #fff;
+    border: 2px solid #42966e;
+}
+.services-box:hover{
+    box-shadow: 0px 0px 40px rgba(0, 0, 0, .1);
+}
+.heard-enough{
+    background-color: #fff;
+    padding-top: 100px;
+}
+.heard-enough h2{
+   color: #444;
+    font-family: 'Arimo', sans-serif;
+    font-size: 55px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.heard-enough p{
+    color: #5dae87;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    margin-bottom: 50px;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+}
+.button3{
+    background-color:#5dae87;
+    width: 200px;
+    height: 60px;
+    color: #fff;
+    border-radius: 999px;
+    border: 2px solid #5dae87;
+    text-transform: uppercase;
+    font-family: 'Arimo', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    margin-left: 500px;
+    margin-bottom: 100px;
+}
+.terms{
+    font-family:'Arimo', sans-serif ;
+    font-size: 18px;
+    color: #777;
+}
+.terms:hover{
+    color: #5dae87;
+}
+.footer{
+    background-color: #444;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer h2{
+    font-weight: 700;
+    font-size: 'Arimo', sans-serif;
+    font-size: 18px;
+    text-transform: uppercase;
+    color:#fff;
+    margin-bottom: 10px;
+}
+.social-box{
+    width: 44px;
+    height:44px;
+    background-color: #363636;
+    border-radius: 50%;
+}
+.socials{
+    display: flex;
+    gap: 30px;
+    padding-left: 400px;
+    padding-top: 0px;
+}
+.social-img{
+    padding-left: 20px;
+    height: 10px;
+    width: 30px;
+    margin-top: 15px;
+    margin-right: 10px;
+}
+.social-box:hover{
+    background-color: #42966e;
+    border: 2px solid #42966e;
+}
